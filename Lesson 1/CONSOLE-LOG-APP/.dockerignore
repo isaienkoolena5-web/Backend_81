@@ -1,0 +1,10 @@
+node_modules
+
+// docker build -t console-log-app .
+// docker run --rm console-log-app
+// docker tag console-log-app usik1/console-log-app
+// docker push usik1/console-log-app
+// docker pull mountains6/console-log-app:latest
+// run --rm mountains6/console-log-app:latest
+
+
